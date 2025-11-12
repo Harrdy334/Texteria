@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+
+body { background: #1e1f29; min-height:100vh; display:flex; flex-direction:column; align-items:center; color:#fff; transition:0.3s; }
+body.light { background: #f1f3f6; color:#222; }
+
+.container { background: rgba(255,255,255,0.08); backdrop-filter: blur(12px); border-radius:20px; padding:40px; width:90%; max-width:600px; box-shadow: 0 15px 40px rgba(0,0,0,0.4); text-align:center; transition:0.3s; }
+body.light .container { background: rgba(255,255,255,0.9); color:#222; }
+
+h1 { font-size:2rem; margin-bottom:10px; }
+.subtitle { color:#cfcfcf; margin-bottom:20px; }
+body.light .subtitle { color:#555; }
+
+.drop-area { border:2px dashed rgba(255,255,255,0.2); border-radius:20px; padding:40px; margin:20px 0; cursor:pointer; transition:0.3s; background: rgba(255,255,255,0.05); }
+body.light .drop-area { border-color: #ccc; background: rgba(0,0,0,0.02); }
+.drop-area.dragover { background: rgba(255,255,255,0.15); }
+.drop-area.dragover p { transform: scale(1.05); }
+
+.upload-label { display:inline-block; padding:12px 30px; background: linear-gradient(90deg, #7f5af0, #2cb67d); border-radius:30px; cursor:pointer; font-weight:600; color:white; transition:0.3s; margin-top:10px; }
+.upload-label:hover { transform: scale(1.05); }
+
+input[type="file"] { display:none; }
+
+.controls { display:flex; justify-content:center; gap:15px; margin-bottom:20px; }
+button { padding:10px 25px; border:none; border-radius:30px; font-size:1rem; font-weight:600; color:white; background:linear-gradient(90deg, #2cb67d, #7f5af0); cursor:pointer; transition:0.3s; }
+button:hover { transform: scale(1.05); }
+button.ghost { background:transparent; border:1px solid rgba(255,255,255,0.3); color:inherit; }
+
+.progress-container { display:none; margin-top:20px; text-align:center; }
+.progress-bar { width:0%; height:10px; background: linear-gradient(90deg,#2cb67d,#7f5af0); border-radius:10px; margin-bottom:5px; transition:0.3s; }
+
+.output { display:none; margin-top:20px; text-align:left; }
+textarea { width:100%; height:200px; border-radius:10px; padding:10px; font-size:0.95rem; background: rgba(255,255,255,0.1); color:#fff; border:none; resize:none; transition:0.3s; }
+body.light textarea { background: #f1f3f6; color:#222; }
+
+footer { margin-top:30px; font-size:0.9rem; color:#aaa; }
+
+.theme-toggle { position:fixed; top:20px; right:20px; cursor:pointer; }
+.theme-toggle input { display:none; }
+.theme-toggle span { font-size:1.3rem; }
+
+@media(max-width:600px) { .container { padding:25px; } }
